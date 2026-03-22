@@ -64,6 +64,7 @@ export default function Detail() {
   // CÁLCULO DE LA MEDIA DINÁMICA
   // Simulamos que la película ya tenía 5 votos para que la media sea realista.
   // Si el usuario ha votado, sumamos su nota y dividimos entre 6.
+  // Es una simulación ya que no va a haber más de un usuario verdaderamente, en el caso contrario cambiaríamos la lógica
   const currentAverage = userRating > 0 
     ? ((movie.rating * 5 + userRating) / 6).toFixed(1) 
     : movie.rating;
@@ -137,7 +138,7 @@ export default function Detail() {
         </div>
       </div>
 
-      {/* SECCIÓN DE COMENTARIOS (Sigue igual) */}
+      {/* SECCIÓN DE COMENTARIOS */}
       <div className="bg-white p-8 rounded-2xl shadow-xl border border-slate-100">
         <h3 className="text-2xl font-bold text-slate-900 mb-6">Comentarios 💬</h3>
         <form onSubmit={handleAddComment} className="mb-8">

@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { movies } from '../data/movies'; // Asegúrate de que la ruta sea correcta
+import { movies } from '../data/movies';
 
 export default function Favorites() {
   const [favoriteMovies, setFavoriteMovies] = useState([]);
